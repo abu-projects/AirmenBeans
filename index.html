@@ -1,69 +1,566 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Airmen Beans - Premium Energy Supplements</title>
-    <link href="styles.css" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AIRMEN BEANS - The Essence of Energy</title>
+<script src="https://cdn.tailwindcss.com/3.4.16">
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+<style>
+:where([class^="ri-"])::before {
+content: "\f3c2";
+}
+.vintage-text {
+text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+.product-glow {
+filter: drop-shadow(0 0 20px rgba(255,255,255,0.1));
+}
+.metallic-text {
+color: #d4a574;
+}
+</style>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        primary: "#d4a574",
+        secondary: "#b8860b",
+      },
+      borderRadius: {
+        none: "0px",
+        sm: "4px",
+        DEFAULT: "8px",
+        md: "12px",
+        lg: "16px",
+        xl: "20px",
+        "2xl": "24px",
+        "3xl": "32px",
+        full: "9999px",
+        button: "8px",
+      },
+    },
+  },
+};
+</script>
 </head>
-<body>
-    <div class="container">
-        <!-- Navigation Bar -->
-        <nav class="navbar">
-            <div class="nav-item">Home</div>
-            <div class="nav-item">Products</div>
-            <div class="nav-item">About</div>
-            <div class="nav-item">Contact</div>
-            <button class="nav-button"></button>
-        </nav>
-
-        <!-- Hero Section -->
-        <section class="hero">
-            <!-- Left Side - Propeller Airplane -->
-            <div class="airplane-container">
-                <div class="airplane"></div>
-                <div class="cta-button"></div>
-            </div>
-
-            <!-- Center - Product Pouch -->
-            <div class="product-container">
-                <div class="product-pouch">
-                    <div class="zipper"></div>
-                </div>
-                <div class="scatter-elements">
-                    <div class="coffee-beans"></div>
-                    <div class="guarana"></div>
-                    <div class="leaves"></div>
-                </div>
-            </div>
-
-            <!-- Right Side - Radar -->
-            <div class="radar-container">
-                <div class="radar">
-                    <div class="radar-center"></div>
-                    <div class="stars"></div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Content Section -->
-        <section class="content-section">
-            <!-- Left Block - Aviator Portrait -->
-            <div class="content-block aviator-block">
-                <div class="aviator-portrait"></div>
-            </div>
-
-            <!-- Center Block - Badge -->
-            <div class="content-block badge-block">
-                <div class="badge"></div>
-            </div>
-
-            <!-- Right Block - Aircraft -->
-            <div class="content-block aircraft-block">
-                <div class="grounded-aircraft"></div>
-            </div>
-        </section>
-    </div>
-    <script src="script.js"></script>
+<body class="bg-slate-800 text-white overflow-x-hidden">
+<header class="relative z-50 w-full px-8 py-4" style="background-color: rgba(11, 19, 35, 1)">
+<nav class="flex items-center justify-between">
+<div class="flex items-center">
+<img src="https://static.readdy.ai/image/3fbc212699fd94419ff9b65c079d4941/15c2b559a53036b20d44d7ae739427ac.png" alt="AIRMEN BEANS" class="h-12 w-auto">
+</div>
+<div class="hidden md:flex items-center space-x-8 text-sm font-medium">
+<a href="#home" class="text-gray-300 hover:text-white transition-colors">HOME</a>
+<a href="#products" class="text-gray-300 hover:text-white transition-colors">PRODUCTS</a>
+<a href="#benefits" class="text-gray-300 hover:text-white transition-colors">BENEFITS</a>
+<a href="#ingredients" class="text-gray-300 hover:text-white transition-colors">INGREDIENTS</a>
+<a href="#contact" class="text-gray-300 hover:text-white transition-colors">CONTACT</a>
+<a href="#reviews" class="text-gray-300 hover:text-white transition-colors">REVIEWS</a>
+</div>
+<div class="flex items-center space-x-4">
+<button class="px-4 py-2 border border-gray-400 text-gray-300 hover:text-white hover:border-white transition-colors !rounded-button whitespace-nowrap">
+EN/FR
+</button>
+<button class="px-6 py-2 bg-primary text-black font-medium hover:bg-secondary transition-colors !rounded-button whitespace-nowrap">
+ORDER ONLINE
+</button>
+</div>
+</nav>
+</header>
+<main>
+<section id="home" class="relative min-h-screen" style="background-image: url('https://readdy.ai/api/search-image?query=Dark%20navy%20blue%20aviation%20themed%20background%20with%20vintage%20aircraft%20elements%2C%20coffee%20beans%20scattered%20around%2C%20metallic%20bronze%20accents%2C%20sophisticated%20premium%20atmosphere%2C%20deep%20blue%20gradient%20background%20with%20subtle%20texture%2C%20aviation%20instruments%20and%20gauges%2C%20vintage%20military%20aircraft%20silhouettes%2C%20coffee%20plantation%20elements%2C%20luxury%20product%20photography%20lighting%2C%20cinematic%20depth%20of%20field&width=1920&height=1080&seq=hero-bg&orientation=landscape'); background-size: cover; background-position: center;">
+<div class="absolute inset-0 bg-slate-900/70"></div>
+<div class="relative z-10 container mx-auto px-8 py-16">
+<div class="text-center mb-16">
+<h2 class="text-6xl md:text-8xl font-bold mb-6 vintage-text tracking-wider">
+ENERGY FOR EVERYONE
+</h2>
+<div class="flex items-center justify-center space-x-4 mb-8">
+<div class="h-px bg-primary w-24"></div>
+<span class="text-2xl font-medium metallic-text">TRUSTED BY MILLIONS</span>
+<div class="w-3 h-3 bg-primary rounded-full"></div>
+<span class="text-2xl font-medium metallic-text">WORLDWIDE</span>
+<div class="h-px bg-primary w-24"></div>
+</div>
+<p class="text-xl text-gray-300 max-w-2xl mx-auto">Experience the perfect blend of natural coffee and guarana, crafted with over 50 years of expertise. Join millions who trust AirmenBeans for their daily energy boost.</p>
+<div class="flex items-center justify-center space-x-2 mb-12">
+<div class="flex space-x-1">
+<i class="ri-star-fill text-primary text-xl"></i>
+<i class="ri-star-fill text-primary text-xl"></i>
+<i class="ri-star-fill text-primary text-xl"></i>
+<i class="ri-star-fill text-primary text-xl"></i>
+<i class="ri-star-fill text-primary text-xl"></i>
+</div>
+<span class="text-lg font-medium ml-4">SUGAR ABSORPTION</span>
+</div>
+</div>
+<div class="flex items-center justify-center mb-16">
+<div class="relative">
+<div class="product-glow">
+<img src="https://static.readdy.ai/image/3fbc212699fd94419ff9b65c079d4941/1f5bef9bd5dea64d21c8581df41cfd89.png" alt="AIRMEN BEANS Coffee Guarana Pastilles" class="w-80 h-96 object-cover object-center mx-auto">
+</div>
+</div>
+</div>
+<div class="text-center mb-16">
+<button class="px-12 py-4 bg-primary text-black text-xl font-bold hover:bg-secondary transition-colors !rounded-button whitespace-nowrap">
+DISCOVER NOW
+</button>
+</div>
+</div>
+</section>
+<section class="bg-slate-900 py-16">
+<div class="container mx-auto px-8">
+<div class="text-center mb-16">
+<h3 class="text-4xl font-bold metallic-text mb-8">WHY MILLIONS CHOOSE AIRMENBEANS</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="relative group">
+<div class="absolute top-4 left-4 bg-black/70 px-4 py-2 rounded">
+<span class="text-primary font-bold text-lg">SUGAR-FREE</span>
+</div>
+<img src="https://readdy.ai/api/search-image?query=Vintage%20aviation%20pilot%20portrait%2C%20classic%20aviator%20with%20leather%20jacket%20and%20goggles%2C%20sepia%20tone%20photography%2C%20professional%20pilot%20from%20golden%20age%20of%20aviation%2C%20vintage%20aircraft%20in%20background%2C%20heroic%20aviation%20theme%2C%20classic%20black%20and%20white%20photography%20style&width=400&height=300&seq=pilot-1&orientation=landscape" alt="Vintage Aviation" class="w-full h-64 object-cover object-top rounded-lg">
+</div>
+<div class="relative group">
+<div class="absolute inset-0 bg-black/40 rounded-lg flex items-center justify-center">
+<div class="text-center">
+<h3 class="text-3xl font-bold metallic-text mb-2">AIRMEN</h3>
+<p class="text-gray-300">Premium Energy Formula</p>
+</div>
+</div>
+<img src="https://readdy.ai/api/search-image?query=Close-up%20shot%20of%20AIRMEN%20BEANS%20logo%20and%20branding%2C%20metallic%20bronze%20lettering%20on%20dark%20background%2C%20premium%20coffee%20brand%20identity%2C%20luxury%20food%20packaging%20detail%2C%20sophisticated%20typography%2C%20coffee%20beans%20texture%2C%20vintage%20aviation%20inspired%20design&width=400&height=300&seq=brand-closeup&orientation=landscape" alt="Brand Identity" class="w-full h-64 object-cover object-top rounded-lg">
+</div>
+<div class="relative group">
+<div class="absolute bottom-4 right-4 bg-black/70 px-4 py-2 rounded">
+<span class="text-white font-bold">SHOP NOW</span>
+</div>
+<div class="absolute bottom-4 left-4 bg-primary/90 px-4 py-2 rounded">
+<span class="text-black font-bold">LONG ABSORBENCY</span>
+<br>
+<span class="text-black text-sm">LONG-LASTING ENERGY</span>
+</div>
+<img src="https://readdy.ai/api/search-image?query=Modern%20military%20aircraft%20in%20flight%2C%20sleek%20fighter%20jet%20against%20dramatic%20sky%2C%20aviation%20excellence%2C%20high-performance%20aircraft%2C%20dynamic%20flight%20photography%2C%20professional%20aviation%20imagery%2C%20powerful%20aircraft%20design%2C%20military%20aviation%20theme&width=400&height=300&seq=modern-aircraft&orientation=landscape" alt="Modern Aviation" class="w-full h-64 object-cover object-top rounded-lg">
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="products" class="bg-slate-800 py-24">
+<div class="container mx-auto px-8">
+<h2 class="text-4xl font-bold text-center text-primary mb-16">CLASSIC COLLECTION</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="bg-slate-900 rounded-lg p-8 text-center">
+<div class="w-16 h-16 flex items-center justify-center mx-auto mb-6">
+<i class="ri-capsule-line text-primary text-4xl"></i>
+</div>
+<h3 class="text-2xl font-bold mb-4">Classic Energy</h3>
+<p class="text-gray-400 mb-6">Our signature coffee-guarana blend for sustained energy and focus.</p>
+<button class="px-6 py-2 bg-primary text-black font-medium hover:bg-secondary transition-colors !rounded-button whitespace-nowrap">Learn More</button>
+</div>
+<div class="bg-slate-900 rounded-lg p-8 text-center">
+<div class="w-16 h-16 flex items-center justify-center mx-auto mb-6">
+<i class="ri-leaf-line text-primary text-4xl"></i>
+</div>
+<h3 class="text-2xl font-bold mb-4">Natural Boost</h3>
+<p class="text-gray-400 mb-6">Sugar-free formula with enhanced natural ingredients.</p>
+<button class="px-6 py-2 bg-primary text-black font-medium hover:bg-secondary transition-colors !rounded-button whitespace-nowrap">Learn More</button>
+</div>
+<div class="bg-slate-900 rounded-lg p-8 text-center">
+<div class="w-16 h-16 flex items-center justify-center mx-auto mb-6">
+<i class="ri-fire-line text-primary text-4xl"></i>
+</div>
+<h3 class="text-2xl font-bold mb-4">Performance Plus</h3>
+<p class="text-gray-400 mb-6">Maximum strength formula for intense focus and energy.</p>
+<button class="px-6 py-2 bg-primary text-black font-medium hover:bg-secondary transition-colors !rounded-button whitespace-nowrap">Learn More</button>
+</div>
+</div>
+</div>
+</section>
+<section id="benefits" class="bg-slate-900 py-24">
+<div class="container mx-auto px-8">
+<h2 class="text-4xl font-bold text-center text-primary mb-16">VINTAGE ENERGY BENEFITS</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="flex items-start space-x-6">
+<div class="w-12 h-12 flex items-center justify-center flex-shrink-0">
+<i class="ri-timer-line text-primary text-3xl"></i>
+</div>
+<div>
+<h3 class="text-2xl font-bold mb-4">Long-Lasting Energy</h3>
+<p class="text-gray-400">Experience sustained energy release throughout your day without crashes. Our unique formula ensures steady absorption for optimal performance.</p>
+</div>
+</div>
+<div class="flex items-start space-x-6">
+<div class="w-12 h-12 flex items-center justify-center flex-shrink-0">
+<i class="ri-mental-health-line text-primary text-3xl"></i>
+</div>
+<div>
+<h3 class="text-2xl font-bold mb-4">Enhanced Focus</h3>
+<p class="text-gray-400">Improve concentration and mental clarity with our specially crafted blend of natural ingredients that support cognitive function.</p>
+</div>
+</div>
+<div class="flex items-start space-x-6">
+<div class="w-12 h-12 flex items-center justify-center flex-shrink-0">
+<i class="ri-heart-pulse-line text-primary text-3xl"></i>
+</div>
+<div>
+<h3 class="text-2xl font-bold mb-4">Health Conscious</h3>
+<p class="text-gray-400">Sugar-free and made with natural ingredients, our formula supports your healthy lifestyle while providing the energy you need.</p>
+</div>
+</div>
+<div class="flex items-start space-x-6">
+<div class="w-12 h-12 flex items-center justify-center flex-shrink-0">
+<i class="ri-shield-check-line text-primary text-3xl"></i>
+</div>
+<div>
+<h3 class="text-2xl font-bold mb-4">Quality Assured</h3>
+<p class="text-gray-400">Every batch is rigorously tested in our ISO-certified facilities to ensure consistent quality and effectiveness.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="ingredients" class="bg-slate-800 py-24">
+<div class="container mx-auto px-8">
+<h2 class="text-4xl font-bold text-center text-primary mb-16">RETRO FORMULA INGREDIENTS</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div>
+<div class="space-y-8">
+<div class="bg-slate-900 p-6 rounded-lg">
+<h3 class="text-xl font-bold mb-2">Premium Coffee Extract</h3>
+<p class="text-gray-400">Sourced from the finest coffee beans, providing natural caffeine and antioxidants.</p>
+</div>
+<div class="bg-slate-900 p-6 rounded-lg">
+<h3 class="text-xl font-bold mb-2">Guarana Seed Extract</h3>
+<p class="text-gray-400">Natural energy booster rich in beneficial compounds for sustained vitality.</p>
+</div>
+<div class="bg-slate-900 p-6 rounded-lg">
+<h3 class="text-xl font-bold mb-2">Natural Flavors</h3>
+<p class="text-gray-400">Carefully selected natural ingredients for an exceptional taste experience.</p>
+</div>
+</div>
+</div>
+<div>
+<img src="https://readdy.ai/api/search-image?query=Vintage%20style%20product%20photography%20of%20coffee-guarana%20lozenges%20arranged%20on%20antique%20apothecary%20table%2C%201970s%20pharmaceutical%20aesthetic%2C%20warm%20sepia%20tones%2C%20retro%20medicine%20cabinet%20with%20glass%20jars%20containing%20coffee%20beans%20and%20guarana%20seeds%2C%20nostalgic%20product%20display%20with%20brass%20scales%20and%20old%20prescription%20papers%2C%20dramatic%20studio%20lighting&width=600&height=400&seq=ingredients&orientation=landscape" alt="Classic Formula Ingredients" class="rounded-lg w-full">
+</div>
+</div>
+</div>
+</section>
+<section id="contact" class="bg-slate-900 py-24">
+<div class="container mx-auto px-8">
+<h2 class="text-4xl font-bold text-center text-[#C41E3A] mb-16">KONTAKTIEREN SIE UNS</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+<div>
+<h3 class="text-2xl font-bold mb-6">Hauptsitz</h3>
+<div class="space-y-4 text-gray-400">
+<p class="flex items-center">
+<i class="ri-map-pin-line text-[#C41E3A] mr-4"></i>
+Geschäftszentrum, Energieallee 123
+</p>
+<p class="flex items-center">
+<i class="ri-phone-line text-[#C41E3A] mr-4"></i>
++49 (800) 123-4567
+</p>
+<p class="flex items-center">
+<i class="ri-mail-line text-[#C41E3A] mr-4"></i>
+kontakt@airmenbeans.com
+</p>
+</div>
+<div class="mt-12">
+<h3 class="text-2xl font-bold mb-6">Öffnungszeiten</h3>
+<div class="space-y-2 text-gray-400">
+<p>Montag - Freitag: 9:00 - 18:00 Uhr</p>
+<p>Samstag: 10:00 - 16:00 Uhr</p>
+<p>Sonntag: Geschlossen</p>
+</div>
+</div>
+</div>
+<div>
+<form class="space-y-6">
+<div>
+<input type="text" placeholder="Ihr Name" class="w-full px-4 py-3 bg-slate-800 border border-gray-700 rounded-lg focus:outline-none focus:border-primary">
+</div>
+<div>
+<input type="email" placeholder="Ihre E-Mail" class="w-full px-4 py-3 bg-slate-800 border border-gray-700 rounded-lg focus:outline-none focus:border-primary">
+</div>
+<div>
+<textarea placeholder="Ihre Nachricht" rows="5" class="w-full px-4 py-3 bg-slate-800 border border-gray-700 rounded-lg focus:outline-none focus:border-primary"></textarea>
+</div>
+<button class="px-8 py-3 bg-[#C41E3A] text-white font-medium hover:bg-[#A01830] transition-colors !rounded-button whitespace-nowrap">Nachricht Senden</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<section id="order" class="bg-slate-900 py-24">
+<div class="container mx-auto px-8">
+<h2 class="text-4xl font-bold text-center text-primary mb-16">EXPERIENCE THE CLASSIC</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center bg-slate-900 rounded-xl p-12" style="">
+<div>
+<h3 class="text-3xl font-bold mb-6">Starter Test Package</h3>
+<p class="text-xl text-gray-400 mb-8">Try it for (almost) nothing - but get full energy!</p>
+<ul class="space-y-4 mb-8">
+<li class="flex items-center text-gray-300">
+<i class="ri-checkbox-circle-line text-primary mr-3"></i>
+3 Different Flavors
+</li>
+<li class="flex items-center text-gray-300">
+<i class="ri-checkbox-circle-line text-primary mr-3"></i>
+5 Pastilles Per Flavor
+</li>
+<li class="flex items-center text-gray-300">
+<i class="ri-checkbox-circle-line text-primary mr-3"></i>
+Free Shipping
+</li>
+<li class="flex items-center text-gray-300">
+<i class="ri-checkbox-circle-line text-primary mr-3"></i>
+Satisfaction Guarantee
+</li>
+</ul>
+<div class="flex items-center mb-8">
+<span class="text-4xl font-bold">€4.99</span>
+<span class="text-gray-400 ml-2">only</span>
+</div>
+<button class="px-8 py-4 bg-primary text-black font-bold text-lg hover:bg-secondary transition-colors !rounded-button whitespace-nowrap">
+Order Test Package Now
+</button>
+<p class="text-sm text-gray-400 mt-4">Free shipping in Germany • 30-day money-back guarantee</p>
+</div>
+<div class="relative">
+<img src="https://static.readdy.ai/image/3fbc212699fd94419ff9b65c079d4941/928294ffcdc449934734d77ff1475991.png" alt="AIRMEN BEANS Test Package" class="rounded-lg">
+<div class="absolute -top-4 -right-4 bg-primary text-white px-4 py-1 rounded-full text-sm font-bold">
+Limited
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="reviews" class="bg-slate-800 py-24">
+<div class="container mx-auto px-8">
+<h2 class="text-4xl font-bold text-center text-primary mb-16">TESTIMONIALS SINCE 1973</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-slate-900 p-8 rounded-lg">
+<div class="flex items-center mb-4">
+<div class="flex space-x-1">
+<i class="ri-star-fill text-primary"></i>
+<i class="ri-star-fill text-primary"></i>
+<i class="ri-star-fill text-primary"></i>
+<i class="ri-star-fill text-primary"></i>
+<i class="ri-star-fill text-primary"></i>
+</div>
+<span class="ml-2 text-gray-400">5.0</span>
+</div>
+<p class="text-gray-400 mb-6">"Perfect energy boost without the jitters. I use it daily for my morning routine and afternoon meetings."</p>
+<div class="flex items-center">
+<div class="w-12 h-12 bg-slate-800 rounded-full flex items-center justify-center">
+<i class="ri-user-line text-primary"></i>
+</div>
+<div class="ml-4">
+<h4 class="font-bold">Michael Anderson</h4>
+<p class="text-sm text-gray-400">Business Executive</p>
+</div>
+</div>
+</div>
+<div class="bg-slate-900 p-8 rounded-lg">
+<div class="flex items-center mb-4">
+<div class="flex space-x-1">
+<i class="ri-star-fill text-primary"></i>
+<i class="ri-star-fill text-primary"></i>
+<i class="ri-star-fill text-primary"></i>
+<i class="ri-star-fill text-primary"></i>
+<i class="ri-star-fill text-primary"></i>
+</div>
+<span class="ml-2 text-gray-400">5.0</span>
+</div>
+<p class="text-gray-400 mb-6">"As a professional athlete, I need clean energy. AirmenBeans delivers exactly that - pure, lasting energy without crashes."</p>
+<div class="flex items-center">
+<div class="w-12 h-12 bg-slate-800 rounded-full flex items-center justify-center">
+<i class="ri-user-line text-primary"></i>
+</div>
+<div class="ml-4">
+<h4 class="font-bold">Sarah Martinez</h4>
+<p class="text-sm text-gray-400">Professional Athlete</p>
+</div>
+</div>
+</div>
+<div class="bg-slate-900 p-8 rounded-lg">
+<div class="flex items-center mb-4">
+<div class="flex space-x-1">
+<i class="ri-star-fill text-primary"></i>
+<i class="ri-star-fill text-primary"></i>
+<i class="ri-star-fill text-primary"></i>
+<i class="ri-star-fill text-primary"></i>
+<i class="ri-star-fill text-primary"></i>
+</div>
+<span class="ml-2 text-gray-400">5.0</span>
+</div>
+<p class="text-gray-400 mb-6">"The sugar-free formula is perfect for my lifestyle. Great taste and consistent energy throughout the day."</p>
+<div class="flex items-center">
+<div class="w-12 h-12 bg-slate-800 rounded-full flex items-center justify-center">
+<i class="ri-user-line text-primary"></i>
+</div>
+<div class="ml-4">
+<h4 class="font-bold">David Chen</h4>
+<p class="text-sm text-gray-400">Health Coach</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</section>
+<section id="contact" class="bg-slate-900 py-24">
+<div class="container mx-auto px-8">
+<h2 class="text-4xl font-bold text-center text-[#C41E3A] mb-16">KONTAKTIEREN SIE UNS</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+<div>
+<h3 class="text-2xl font-bold mb-6">Hauptsitz</h3>
+<div class="space-y-4 text-gray-400">
+<p class="flex items-center">
+<i class="ri-map-pin-line text-[#C41E3A] mr-4"></i>
+Geschäftszentrum, Energieallee 123
+</p>
+<p class="flex items-center">
+<i class="ri-phone-line text-[#C41E3A] mr-4"></i>
++49 (800) 123-4567
+</p>
+<p class="flex items-center">
+<i class="ri-mail-line text-[#C41E3A] mr-4"></i>
+kontakt@airmenbeans.com
+</p>
+</div>
+<div class="mt-12">
+<h3 class="text-2xl font-bold mb-6">Öffnungszeiten</h3>
+<div class="space-y-2 text-gray-400">
+<p>Montag - Freitag: 9:00 - 18:00 Uhr</p>
+<p>Samstag: 10:00 - 16:00 Uhr</p>
+<p>Sonntag: Geschlossen</p>
+</div>
+</div>
+</div>
+<div>
+<form class="space-y-6">
+<div>
+<input type="text" placeholder="Ihr Name" class="w-full px-4 py-3 bg-slate-800 border border-gray-700 rounded-lg focus:outline-none focus:border-primary">
+</div>
+<div>
+<input type="email" placeholder="Ihre E-Mail" class="w-full px-4 py-3 bg-slate-800 border border-gray-700 rounded-lg focus:outline-none focus:border-primary">
+</div>
+<div>
+<textarea placeholder="Ihre Nachricht" rows="5" class="w-full px-4 py-3 bg-slate-800 border border-gray-700 rounded-lg focus:outline-none focus:border-primary"></textarea>
+</div>
+<button class="px-8 py-3 bg-[#C41E3A] text-white font-medium hover:bg-[#A01830] transition-colors !rounded-button whitespace-nowrap">Nachricht Senden</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<footer class="bg-slate-800 py-16">
+<div class="container mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+<div>
+<div class="flex items-center">
+<img src="https://static.readdy.ai/image/3fbc212699fd94419ff9b65c079d4941/15c2b559a53036b20d44d7ae739427ac.png" alt="AIRMEN BEANS" class="h-8 w-auto">
+</div>
+<p class="text-gray-400 text-sm">Globaler Marktführer für natürliche Energielösungen</p>
+<p class="text-gray-400 text-sm mt-2">Gegründet 1973</p>
+</div>
+<div>
+<h4 class="text-lg font-bold mb-4">Unternehmen</h4>
+<ul class="space-y-2 text-gray-400">
+<li>Über Uns</li>
+<li>Karriere</li>
+<li>Pressebereich</li>
+<li>Nachhaltigkeit</li>
+</ul>
+</div>
+<div>
+<h4 class="text-lg font-bold mb-4">Globale Niederlassungen</h4>
+<ul class="space-y-2 text-gray-400">
+<li>Nordamerika</li>
+<li>Europa</li>
+<li>Asien-Pazifik</li>
+<li>Naher Osten</li>
+</ul>
+</div>
+<div>
+<h4 class="text-lg font-bold mb-4">Kontakt</h4>
+<ul class="space-y-2 text-gray-400">
+<li>Kundenservice</li>
+<li>Unternehmensbeziehungen</li>
+<li>Investorenbeziehungen</li>
+<li>Medienanfragen</li>
+</ul>
+</div>
+</div>
+<div class="flex items-center space-x-6">
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-facebook-fill text-gray-400 hover:text-primary transition-colors"></i>
+</div>
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-instagram-line text-gray-400 hover:text-primary transition-colors"></i>
+</div>
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-twitter-line text-gray-400 hover:text-primary transition-colors"></i>
+</div>
+</div>
+</div>
+<div class="border-t border-gray-700 mt-8 pt-8 text-center">
+<p class="text-gray-400 text-sm">© 2025 AIRMEN BEANS. Alle Rechte vorbehalten. | Premium Kaffee-Guarana-Pastillen</p>
+</div>
+</div>
+</footer>
+<script id="navigation-interactions">
+document.addEventListener("DOMContentLoaded", function () {
+  const navLinks = document.querySelectorAll("nav a");
+  navLinks.forEach((link) => {
+    link.addEventListener("click", function (e) {
+      e.preventDefault();
+      const targetId = this.getAttribute("href").substring(1);
+      const targetSection = document.getElementById(targetId);
+      if (targetSection) {
+        targetSection.scrollIntoView({ behavior: "smooth" });
+      }
+    });
+    link.addEventListener("mouseenter", function () {
+      this.style.transform = "translateY(-2px)";
+    });
+    link.addEventListener("mouseleave", function () {
+      this.style.transform = "translateY(0)";
+    });
+  });
+});
+</script>
+<script id="button-interactions">
+document.addEventListener("DOMContentLoaded", function () {
+  const buttons = document.querySelectorAll("button");
+  buttons.forEach((button) => {
+    button.addEventListener("mouseenter", function () {
+      this.style.transform = "scale(1.05)";
+    });
+    button.addEventListener("mouseleave", function () {
+      this.style.transform = "scale(1)";
+    });
+  });
+});
+</script>
+<script id="gallery-interactions">
+document.addEventListener("DOMContentLoaded", function () {
+  const galleryItems = document.querySelectorAll(".group");
+  galleryItems.forEach((item) => {
+    item.addEventListener("mouseenter", function () {
+      this.style.transform = "translateY(-8px)";
+      this.style.transition = "transform 0.3s ease";
+    });
+    item.addEventListener("mouseleave", function () {
+      this.style.transform = "translateY(0)";
+    });
+  });
+});
+</script>
 </body>
 </html>
